@@ -44,6 +44,7 @@ A collection of awesome things regarding DSPy.
 - [TS-DSPy](https://github.com/ardada2468/LLMTypeSafe) - DSPy for TypeScript. Signatures are declared as classes or strings, model output is validated against them at runtime with zod, and OpenAI, Anthropic, and Gemini sit behind one interface. Includes Predict, ChainOfThought, and a ReAct-style tool loop.
 - [llm-schema-lite](https://github.com/rohitgarud/llm-schema-lite) - Drop-in `dspy.Adapter` that swaps the JSON Schema block in DSPy prompts for a compact schema with constraints inline (typically 40-70% fewer schema tokens) and adds parse-time repair for small-model replies; also ships `JevAdapter` / `SemIfLM` for logit-based yes/no judging with local models. `pip install "llm-schema-lite[dspy]"`
 - [reliopt](https://github.com/obielin/reliopt) - Reliability-constrained, multi-objective optimization for LLM/agent programs — contract-gated Pareto frontiers instead of a single blended score.
+- [optimize-llm-judge](https://github.com/I-Halder/optimize-llm-judge) - Chooses `N` and `threshold` for `dspy.BestOfN` from a labelled development set: collects attempts the way BestOfN makes them, then estimates the error and mean number of attempts of every setting (experimental adapter).
 
 ### Blogs / Articles
 - [Prompt engineering is a task best left to AI models](https://www.theregister.com/2024/02/22/prompt_engineering_ai_models/)
