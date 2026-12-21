@@ -34,6 +34,7 @@ A collection of awesome things regarding DSPy.
 - [Opentelemetry tracing for DSPy with Langtrace](https://docs.langtrace.ai/supported-integrations/llm-frameworks/dspy#dspy)
 * [DSPy with Raindrop](https://docs.raindrop.ai/integrations/dspy) - Observability integration for DSPy that wraps modules (Predict, ChainOfThought, etc.) to automatically capture inputs, outputs, model, and token usage.
 - [DSPy with Future AGI](https://docs.futureagi.com/integrations/dspy)
+- [DSPy with traceroot](https://traceroot.ai/docs/integrations/dspy) - Trace DSPy modules, predictors and the LM calls under them (inputs, outputs, tokens, latency) in traceroot, an open-source platform that also runs detectors and evals on those runs.
 - [Chemistry Augmented Generationn](https://github.com/scottmreed/chemistry-augmented-generation) MIPRO based optimization of chemical property prediction
 - [Superhighway](https://superhighway.walls.sh/guides/web-search-dspy) - Real-time web search for DSPy programs — wrap `/search`, `/news`, `/images`, `/scrape`, and `/research` as a `dspy.Tool` for ReAct agents or as a custom `dspy.Module`. Pay-per-call API with a free tier; guide includes runnable examples.
 - [voicetest](https://github.com/voicetestdev/voicetest) - Open-source test harness for voice AI agents that uses DSPy signatures for LLM-based evaluation of call transcripts.
